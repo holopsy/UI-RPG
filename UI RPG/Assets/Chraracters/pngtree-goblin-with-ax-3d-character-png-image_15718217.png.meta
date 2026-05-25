@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 67f5339b0f33ecf46868fa1d8c3eb8fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3605611235724710309
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_0
+  - first:
+      213: 1121032177045148672
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_1
+  - first:
+      213: 8221995471793190288
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_2
+  - first:
+      213: 5566610805824642805
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_3
+  - first:
+      213: 5947776145257889043
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_4
+  - first:
+      213: -8193904901043758842
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_5
+  - first:
+      213: 5744146308788478076
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_6
+  - first:
+      213: 7900188188751296810
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_7
+  - first:
+      213: -3805976305198121468
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_8
+  - first:
+      213: -5058096920149725117
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_9
+  - first:
+      213: -328748144401136980
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_10
+  - first:
+      213: -3735550495323604867
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_11
+  - first:
+      213: -4888734916735235861
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_12
+  - first:
+      213: 1527002674854999527
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_13
+  - first:
+      213: -8996138137081627546
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_14
+  - first:
+      213: 8474596300014248237
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_15
+  - first:
+      213: -3823902051404791609
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_16
+  - first:
+      213: -3571454399457378686
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_17
+  - first:
+      213: 5838908926680832140
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_18
+  - first:
+      213: -1765487025407898451
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_19
+  - first:
+      213: -1307171611603037737
+    second: pngtree-goblin-with-ax-3d-character-png-image_15718217_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 76
+        width: 2375
+        height: 3245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a15787c054b90230800000000000000
+      internalID: 3605611235724710309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_1
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 3232
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0041f8653d4be8f00800000000000000
+      internalID: 1121032177045148672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_2
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 2801
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0957a11d1556a1270800000000000000
+      internalID: 8221995471793190288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_3
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 2631
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe5704e803904d40800000000000000
+      internalID: 5566610805824642805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_4
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 2200
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d73a534eeba8250800000000000000
+      internalID: 5947776145257889043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_5
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 2030
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60954f9d7e6694e80800000000000000
+      internalID: -8193904901043758842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_6
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1599
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70653152ae47bf40800000000000000
+      internalID: 5744146308788478076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_7
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 1429
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29f149fc4b13ad60800000000000000
+      internalID: 7900188188751296810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_8
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 998
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ebc1127b47e2bc0800000000000000
+      internalID: -3805976305198121468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_9
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 828
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3407afa66a70ec9b0800000000000000
+      internalID: -5058096920149725117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_10
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 397
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2c660fd4d007bf0800000000000000
+      internalID: -328748144401136980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_11
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 78
+        width: 239
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78b3b5cd98a82cc0800000000000000
+      internalID: -3735550495323604867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_12
+      rect:
+        serializedVersion: 2
+        x: 2414
+        y: 227
+        width: 86
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be882feae79b72cb0800000000000000
+      internalID: -4888734916735235861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_13
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 75
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5bdc5a7d0013510800000000000000
+      internalID: 1527002674854999527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_14
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 75
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cb7e4270c472380800000000000000
+      internalID: -8996138137081627546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_15
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 75
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21603d3f60db9570800000000000000
+      internalID: 8474596300014248237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_16
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 75
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0412a1855ceeac0800000000000000
+      internalID: -3823902051404791609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_17
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 74
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e36d46525af6ec0800000000000000
+      internalID: -3571454399457378686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 74
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c881ba2abb8f70150800000000000000
+      internalID: 5838908926680832140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_19
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 0
+        width: 74
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac400387eabf77e0800000000000000
+      internalID: -1765487025407898451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-goblin-with-ax-3d-character-png-image_15718217_20
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 0
+        width: 74
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d11ded485efbdde0800000000000000
+      internalID: -1307171611603037737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_0: 3605611235724710309
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_1: 1121032177045148672
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_10: -328748144401136980
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_11: -3735550495323604867
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_12: -4888734916735235861
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_13: 1527002674854999527
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_14: -8996138137081627546
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_15: 8474596300014248237
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_16: -3823902051404791609
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_17: -3571454399457378686
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_18: 5838908926680832140
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_19: -1765487025407898451
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_2: 8221995471793190288
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_20: -1307171611603037737
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_3: 5566610805824642805
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_4: 5947776145257889043
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_5: -8193904901043758842
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_6: 5744146308788478076
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_7: 7900188188751296810
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_8: -3805976305198121468
+      pngtree-goblin-with-ax-3d-character-png-image_15718217_9: -5058096920149725117
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -4,10 +4,16 @@ using UnityEngine;
 
 public class Player : Character
 {
-    [SerializeField] private string charName;
+    [SerializeField] private int baseDamage = 10;
+    [SerializeField] private int healAmount = 15;
 
-    public string CharName
+    public int HealAmount
     {
-        get { return charName; }
+        get { return healAmount; }
+    }
+
+    public override int Attack()
+    {
+        return baseDamage;
     }
 }
